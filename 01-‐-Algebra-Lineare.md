@@ -65,10 +65,10 @@ vengono scritte con il nome del vettore, e poi l'asse di riferimento.
 
 
 
-[Vai alla sezione Iniziale](#Struttura-dei-vettori)
 
 
-## Operazioni sui vettori
+
+## Operazioni sui vettori [Vai alla sezione Iniziale](#Struttura-dei-vettori)
 
 - **ADDIZIONE:**
 
@@ -176,6 +176,3 @@ allora è ortogonale.
 - **PSEUDO PRODOTTO VETTORIALE 2D (cross product)**
 
 Dato un vettore 2D u = ($u^{x},\ u^{y})$
-
-
-[Vai alla sezione Iniziale](#Struttura-dei-vettori)
