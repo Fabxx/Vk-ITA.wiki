@@ -58,3 +58,6 @@ NON confondere il numero di dimensioni con il numero dei vettori! Se un
 vettore è 3D non vuol dire che ci sono 3 frecce sul piano, ma una sola
 freccia con 3 coordinate! Per renderelo più chiaro, le componenti
 vengono scritte con il nome del vettore, e poi l'asse di riferimento.
+
+
+# 02 - Operazioni sui vettori
