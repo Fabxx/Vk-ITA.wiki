@@ -384,9 +384,9 @@ In figura **b** si dimostra che **q** e dato dal punto **p** + il vettore sull'i
 
 # Matrici
 
-## Struttura matrici (TODO)
+[Vai alla sezione Iniziale](#Struttura-dei-vettori)
 
-**01.MATRICI**
+## Struttura matrici
 
 Una matrice $m \times n$ è un array rettangolare di numeri di 
 $m$ **righe** e $n$ **colonne.** Il prodotto tra il numero di righe e colonne ritorna la dimensione della matrice
@@ -417,5 +417,131 @@ Ogni colonna è un asse diverso, e il valore sulla riga appartiene ad un asse sp
 A11, A21 E A31 sono su x, gli altri sono su Y e Z
 
 
-## Operazioni su matrici (TODO)
+## Operazioni su matrici
+
+**02.OPERAZIONI SU MATRICI**
+
+- **SOMMA**
+
+Date due matrici 2x2
+
+$$
+A = \begin{bmatrix}
+1 & 5 \\
+2 & 3
+\end{bmatrix} \quad
+B = \begin{bmatrix}
+6 & 2 \\
+5 & -8
+\end{bmatrix}
+$$
+
+$$
+A + B = \begin{bmatrix}
+1 + 6 & 5 + 2 \\
+2 + 5 & 3 + (-8)
+\end{bmatrix}
+$$
+
+Si sommano i numeri degli assi corrispondenti.
+
+- **SOTTRAZIONE**
+
+$$
+A = \begin{bmatrix}
+1 & 5 \\
+2 & 3
+\end{bmatrix} \quad
+B = \begin{bmatrix}
+6 & 2 \\
+5 & -8
+\end{bmatrix}
+$$
+
+$$
+A - B = \begin{bmatrix}
+1 - 6 & 5 - 2 \\
+2 - 5 & 3 - (-8)
+\end{bmatrix}
+$$
+
+NOTA: i segni uguali ritornano sempre un segno positivo, meno per meno è più, quindi 3 - (-8) = 11.
+
+- **MOLTIPLICAZIONE**
+
+Data una matrice e un numero 3
+
+$$A = \ \begin{bmatrix}
+1 & 5 \\
+ - 2 & 3
+\end{bmatrix}$$
+
+$$3A = \begin{bmatrix}
+3(1) & 3(5) \\
+3( - 2) & 3(3)
+\end{bmatrix} = \ \begin{bmatrix}
+3 & 15 \\
+ - 6 & 9
+\end{bmatrix}\ $$
+
+- **PRODOTTO SCALARE (Matrice x Matrice)**
+
+Date due matrici A e B, per poter effettuare il prodotto scalare tra le
+due:
+
+- Il numero delle colonne di A deve essere uguale al numero di righe di
+  B.
+
+- Le dimensioni delle righe e delle colonne devono combaciare (stesso
+  numero di elementi)
+
+- La moltiplicazione è **riga x colonna**. $A^{i}$ viene moltiplicato
+  per $B^{j}$. Il prodotto scalare viene sommato.
+
+$A = \ \begin{bmatrix}
+1 & 5 \\
+ - 2 & 3
+\end{bmatrix}\ B = \ \begin{bmatrix}
+3 & 15 \\
+ - 6 & 9
+\end{bmatrix}\ \ $ // 2 colonne A, 2 righe B, entrambe 2D
+
+$$A \cdot B = (1 \times 3) + \ (5 \times - 6) + \ (1 \times 15) + \ (5 \times 9)$$
+
+Si ripete per tutto il resto.
+
+- **PRODOTTO SCALARE (Vettore x Matrice)**
+
+E' la somma delle moltiplicazioni riga x colonna, per ogni elemento in
+riga si scorre nella colonna:
+
+$$u = (x,\ y,\ z)$$
+
+$$M = \begin{bmatrix}
+a^{1} & b^{1} & c^{1} \\
+a^{2} & b^{2} & c^{2} \\
+a^{3} & b^{3} & c^{3}
+\end{bmatrix}$$
+
+$$uM = \lbrack\left( xa^{1} + ya^{2} + za^{3} \right),\ \left( xb^{1} + yb^{2} + zb^{3} \right),\ (xc^{1} + yc^{2} + zc^{3})\rbrack$$
+
+Genera un nuovo vettore, creando una **combinazione lineare** di
+elementi.
+
+- **TRASPOSTA DI UNA MATRICE**
+
+Si invertono le righe con le colonne
+
+$$A = \begin{bmatrix}
+1 & 2 \\
+3 & 4
+\end{bmatrix}$$
+
+$$A^{T} = \begin{bmatrix}
+1 & 3 \\
+2 & 4
+\end{bmatrix}$$
+
+Le righe diventano colonne
+
 
