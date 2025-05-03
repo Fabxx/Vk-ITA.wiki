@@ -236,3 +236,69 @@ Il risultato è la porzione da sottrarre al vettore per renderlo
 NOTA: il vettore normalizzato nell'immagine è **w**, i vettori normalizzati corrispondono alle origini delle assi.
 
 <img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/01 - Vettori/07.png?raw=true" alt="01" width="600" height="300"/><br>
+
+
+
+
+
+
+
+## Ortogonalizzazione con prodotto scalare (Algoritmo di Gram-Schmidt) [Vai alla sezione Iniziale](#Struttura-dei-vettori)
+
+Dato un set di vettori 
+
+v = (v0 ... vn-1) 
+
+dove v0 è normalizzato vogliamo renderlo **ortonormale** con 
+
+w = (w0 ... wn-1) 
+
+ovvero tutti i vettori ortogonali e normalizzati.
+
+
+Applichiamo la formula di **Gram-Schmidt:**
+
+w0 = v0 // il primo vettore copia è quello normalizzato.
+
+$$For\ 1 < i < n - 1\ \ \ Set\ wi = vi - \sum_{j = 0}^{i - 1}{proj^{wj}(vi)}$$
+
+$$Set\ wi = \frac{\left| |wi| \right|}{\left| |wi| \right|}$$
+
+Spiegazione:
+
+Per un indice compreso tra 1 e n-1, sottraiamo il vettore attuale con la
+somma di tutte le proiezioni ortogonali tra i vettori normalizzati **j**
+e il vettore attuale **i**. 
+
+Poi normalizza il nuovo vettore. Infine, passa al vettore successivo da rendere ortogonale e normalizzato.
+
+Esempio con 3 vettori:
+
+dato un set di 3 vettori v = ($x,\ y,\ z)$ con x già normalizzato, i = 1 e j = 0 in **v**
+
+vogliamo un set ortonormale w = ($x^{1},\ y^{1},\ z^{1}$), 
+
+Prima creiamo e normalizziamo $y^{1}$
+
+$x^{1} = x$
+
+$$For\ 1 < i < n - 1\ \ \ \ Set\ y^{1} = y - \sum_{j = 0}^{i - 1}{proj^{x^{1}}(y)}$$
+
+$$Set\ y^{1} = \frac{\left| \left| y^{1} \right| \right|}{\left| \left| y^{1} \right| \right|}$$
+
+Ora creiamo e normalizziamo $z^{1}$:
+
+$$Set\ z^{1} = z - \sum_{j = 0}^{i - 1}{proj^{x^{1}}(z) + proj^{y^{1}}(z)\ }$$
+
+$$Set\ z^{1} = \frac{\left| \left| z^{1} \right| \right|}{\left| \left| z^{1} \right| \right|}$$
+
+Ora tutti i vettori sono ortogonali e normalizzati, coincidono con gli assi. 
+
+NOTA: x y e z sarebbero w0, w1 e w2 nell'immagine.
+
+![](media/image1.png){width="3.863930446194226in"
+height="4.296465441819772in"}
+
+In breve l'ortogonalizzazione è l'operazione che sottrae le porzioni
+ricavate dalle proiezioni ortogonali per rendere i vettori ortogonali.
+
