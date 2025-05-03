@@ -1,4 +1,5 @@
 # 01 - Vettori
+## Struttura dei vettori
 
 Un vettore possiede:
 
@@ -60,4 +61,119 @@ freccia con 3 coordinate! Per renderelo più chiaro, le componenti
 vengono scritte con il nome del vettore, e poi l'asse di riferimento.
 
 
+
+
+
+
+[Vai alla sezione "01 - Vettori"](#Struttura-dei-vettori)
+
+
 # 02 - Operazioni sui vettori
+
+- **ADDIZIONE:**
+
+Dati due vettori 
+
+**u** = ($u^{x},\ u^{y},\ u^{z}$)
+
+**v** = ($v^{x},\ v^{y},\ v^{z}$)
+
+**u + v** = ($u^{x}\  + \ v^{x}),\ (u^{y}\  + \ v^{y}),\ (u^{z}\  + \ v^{z}$)
+
+In breve, si sommano i componenti sullo **stesso asse.**
+
+- **SOTTRAZIONE**
+
+Dati due vettori 
+
+**u** = ($u^{x},\ u^{y},\ u^{z}$)
+
+**v** = ($v^{x},\ v^{y},\ v^{z}$)
+
+**u + (-v)** = $(u^{x}\  + \  - v^{x}),\ (u^{y}\  + \  - v^{y}),\ (u^{z}\  + \  - v^{z})$
+
+effettuiamo la somma con un vettore negato. Negare un vettore vuol dire
+invertirne la direzione, e sommando una direzione positiva con una
+negativa si ottiene un **accorciamento.**
+
+NOTA: E' l'equivalente del sottrarre direttamente i componenti tra loro.
+
+- **MOLTIPLICAZIONE**
+
+Dato un vettore 
+
+**u** = ($u^{x},\ u^{y},\ u^{z}$) e un **numero reale** **K**
+
+**uK** = $(u^{x}\ K)\ (u^{y}\ K)\ (u^{z}\ K)$
+
+ogni componente viene moltiplicato con un numero. Genera un nuovo
+vettore.
+
+- **CALCOLO MAGNITUDINE**
+
+Dato un vettore 
+
+**u** = ($u^{x},\ u^{y},\ u^{z}$) applichiamo il **Teorema di Pitagora**
+
+**\|\|u\|\|** = ![](media/image1.png){width="0.9957622484689413in"
+height="0.39166666666666666in"}
+
+Nota che qualsiasi risultato proveniente dal teorema è sempre sotto
+radice quadrata. Quindi il valore di \|\|u\|\| è **√x** dove x è il
+risultato.
+
+- **NORMALIZZAZIONE VETTORE SINGOLO**
+
+un vettore **u** è normalizzato solo se la sua magnitudine è **1**
+
+dato un vettore **u** = {$u^{x},\ u^{y},\ u^{z}$} e averne ricavato la
+magnitudine, la normalizzazione di esso è:
+
+**\|\|û\|\|** = $\frac{\left| |u| \right|}{\left| |u| \right|}$
+
+Dividiamo la lunghezza del vettore per sé stesso, ritornando un vettore
+normalizzato.
+
+- **PRODOTTO SCALARE (dot product)**
+
+Dati due vettori **u** = {$u^{x},\ u^{y},\ u^{z}$} e **v** =
+{$v^{x},\ v^{y},\ v^{z}$}
+
+**u • v** = $(u^{x}\ v^{x})\  + \ (u^{y}\ v^{y})\  + \ (u^{z}\ v^{z})$
+
+E la **somma delle moltiplicazioni** tra i componenti. Genera un solo
+numero.
+
+- **PRODOTTO VETTORIALE (cross product)**
+
+Solo per vettori 3D, dati due vettori u = ($u^{x},\ u^{y},\ u^{z}$) e v
+= ($v^{x},\ v^{y},\ v^{z}$)
+
+**u x v** =
+(${(u}^{x}v^{y} - u^{y}v^{x}),\ \ {(u}^{y}v^{z} - u^{z}v^{y}),\ \ (u^{x}v^{z} - u^{z}v^{x}))$
+
+Spiegazione:
+
+Moltiplichiamo i componenti dei due vettori su due assi diversi, il
+risultato viene sottratto alla stessa moltiplicazione ma invertita sugli
+assi.
+
+Questo genera un nuovo vettore 3D **w** ortogonale sia su V che su U.
+
+![](media/image2.png){width="1.8705971128608925in"
+height="2.1265452755905514in"}
+
+Utile per avere un terzo asse con tre coordinate.
+
+NOTA: L'operazione NON è **commutativa.**
+
+**u x v** è diverso da **v x u**
+
+Per controllare se il nuovo vettore è ortogonale, effettuiamo il
+prodotto scalare tra w e u e w con v, se il risultato con entrambi è 0
+allora è ortogonale.
+
+- **PSEUDO PRODOTTO VETTORIALE 2D (cross product)**
+
+Dato un vettore 2D u = ($u^{x},\ u^{y})$
+
