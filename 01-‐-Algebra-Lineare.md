@@ -183,3 +183,54 @@ allora è ortogonale.
 Dato un vettore 2D u = ($u^{x},\ u^{y})$
 
 DA TERMINARE.
+
+
+
+
+
+
+## Angoli e Proiezioni Ortogonali [Vai alla sezione Iniziale](#Struttura-dei-vettori)
+
+- **ANGOLO THETA**
+
+Dati due vettori **u** e **v** l'angolo **theta** tra i due può essere calcolato con:
+
+$$\Theta = {\arccos\left( \frac{u \cdot v}{\left| |u| \right|\ \left| |v| \right|} \right) \approx x{^\circ}}{}$$
+
+NOTA: $\cos^{- 1}{}\$ è la **funzione inversa del coseno**, che si traduce in arcoseno.
+
+Il risultato del **prodotto scalare** viene diviso per la
+moltiplicazione tra le magnitudini dei due vettori. L'Arcoseno viene
+applicato al risultato finale, producendo un valore in gradi **quasi
+uguale** a **x.**
+
+Per **theta** prendiamo in considerazione l'angolo compreso tra 0 e **π** (pigreco)
+
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/01 - Vettori/06.png?raw=true" alt="01" width="300" height="100"/><br>
+
+Per le **proprietà del prodotto scalare**:
+
+- Se $u \cdot v$ = 0 allora $u\  \perp \ v$ i vettori sono
+  **perpendicolari/ortogonali** (angolo a **90°**)
+
+- Se $u \cdot v$ \> 0 allora theta è minore di **90°** (angolo acuto)
+
+- Se $u \cdot v$ \< 0 allora theta è maggiore di **90°** (angolo ottuso)
+
+
+
+- **PROIEZIONE ORTOGONALE**
+
+Dati due vettori (n, v) dove n è normalizzato:
+
+$$proj^{n(v)} = \left( \frac{v \cdot n}{\left| |n| \right|^{2}} \right)\ n$$
+
+Il prodotto scalare viene diviso per la magnitudine del vettore
+normalizzato. Il risultato viene moltiplicato per **ciascun componente
+del vettore normalizzato.**
+
+Il risultato è la porzione da sottrarre al vettore per renderlo
+**ortogonale** rispetto al vettore normalizzato. L'algoritmo di
+**Gram-Schmidt** integra questo sistema.
+
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/01 - Vettori/07.png?raw=true" alt="01" width="600" height="300"/><br>
