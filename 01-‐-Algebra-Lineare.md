@@ -233,4 +233,6 @@ Il risultato è la porzione da sottrarre al vettore per renderlo
 **ortogonale** rispetto al vettore normalizzato. L'algoritmo di
 **Gram-Schmidt** integra questo sistema.
 
+NOTA: il vettore normalizzato nell'immagine è **w**, i vettori normalizzati corrispondono alle origini delle assi.
+
 <img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/01 - Vettori/07.png?raw=true" alt="01" width="600" height="300"/><br>
