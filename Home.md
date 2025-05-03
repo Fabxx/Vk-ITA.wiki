@@ -36,3 +36,11 @@ Se non avete esperienza potete approfondire il linguaggio nei seguenti link:
 </div>
 
 in futuro gli esempi di codice C++ verranno forniti con documentazione in italiano.
+
+# Riferimenti
+
+<div align="left">
+  <ul>
+    <li><a href="https://github.com/KhronosGroup/Vulkan-Samples">Vulkan Samples</a></li>
+  </ul>
+</div>
