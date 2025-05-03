@@ -178,6 +178,7 @@ allora è ortogonale.
 Dato un vettore 2D u = ($u^{x},\ u^{y})$
 
 
+[Vai alla sezione "01 - Vettori"](#Struttura-dei-vettori)
 
 [Vai alla sezione "Operazioni sui vettori"](#Operazioni-sui-vettori)
 
