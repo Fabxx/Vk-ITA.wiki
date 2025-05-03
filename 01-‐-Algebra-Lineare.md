@@ -302,8 +302,7 @@ Ora tutti i vettori sono ortogonali e normalizzati, coincidono con gli assi.
 
 NOTA: x y e z sarebbero w0, w1 e w2 nell'immagine.
 
-![](media/image1.png){width="3.863930446194226in"
-height="4.296465441819772in"}
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/01 - Vettori/08.png?raw=true" alt="01" width="300" height="300"/><br>
 
 In breve l'ortogonalizzazione è l'operazione che sottrae le porzioni
 ricavate dalle proiezioni ortogonali per rendere i vettori ortogonali.
