@@ -307,3 +307,46 @@ NOTA: x y e z sarebbero w0, w1 e w2 nell'immagine.
 In breve l'ortogonalizzazione è l'operazione che sottrae le porzioni
 ricavate dalle proiezioni ortogonali per rendere i vettori ortogonali.
 
+
+
+
+
+
+
+## Ortogonalizzazione con prodotto vettoriale
+
+Solo con vettori 3D, dato un set di vettori
+
+v = ($v^{0},\ v^{1},\ v^{2}$)
+
+dove $v^{0}$ è normalizzato, vogliamo un set di vettori **ortonormale**
+
+**w =** $\mathbf{(}w^{0},\ w^{1},\ w^{2})$
+
+$w^{0} = \frac{v^{0}}{\left| \left| w^{0} \right| \right|}$ // cambia la
+lunghezza, ma non la direzione.
+
+$$Set\ w^{2} = \frac{w^{0} \times v^{1}}{\left| \left| w^{0} \times v^{1} \right| \right|}$$
+
+$$Set\ w^{1} = w^{2} \times w^{0}$$
+
+Il vettore w2 è creato con il prodotto vettoriale tra w0 e v1, diviso
+con la magnitudine del vettore creato. Infine, w1 è dato dal prodotto
+vettoriale tra w2 e w0. 
+
+Nota che i vettori sono già normalizzati, poiché hanno la stessa magnitudine di w0.
+
+Differenze da Gram-Schmidt:
+
+- Questo è possibile solo con vettori 3D
+
+- Questo ritorna un vettore, non un valore scalare
+
+- Non viene calcolata la proiezione ortogonale
+
+ In breve, usa Gram-Schmidt quando lavori con più dimensioni, e usa
+ questo quando lavori solo con 3D e ti serve un vettore ortogonale.
+
+
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/01 - Vettori/08.png?raw=true" alt="01" width="300" height="300"/><br>
+
