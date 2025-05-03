@@ -469,20 +469,21 @@ NOTA: i segni uguali ritornano sempre un segno positivo, meno per meno è più, 
 
 - **MOLTIPLICAZIONE**
 
-Data una matrice e un numero 3
+Data una matrice e un numero k
 
-$$A = \ \begin{bmatrix}
+$$
+A = \begin{bmatrix}
 1 & 5 \\
- - 2 & 3
-\end{bmatrix}$$
+2 & 3
+\end{bmatrix} \quad
+$$
 
-$$3A = \begin{bmatrix}
-3(1) & 3(5) \\
-3( - 2) & 3(3)
-\end{bmatrix} = \ \begin{bmatrix}
-3 & 15 \\
- - 6 & 9
-\end{bmatrix}\ $$
+$$
+Ak = \begin{bmatrix}
+1k & 5k \\
+2k & 3k
+\end{bmatrix} \quad
+$$
 
 - **PRODOTTO SCALARE (Matrice x Matrice)**
 
