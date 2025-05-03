@@ -1,4 +1,4 @@
-# Vettori
+# **Vettori**
 ## Struttura dei vettori
 
 Un vettore possiede:
