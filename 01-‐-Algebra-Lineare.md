@@ -315,6 +315,8 @@ ricavate dalle proiezioni ortogonali per rendere i vettori ortogonali.
 
 ## Ortogonalizzazione con prodotto vettoriale
 
+[Vai alla sezione Iniziale](#Struttura-dei-vettori)
+
 Solo con vettori 3D, dato un set di vettori
 
 v = ($v^{0},\ v^{1},\ v^{2}$)
@@ -349,4 +351,30 @@ Differenze da Gram-Schmidt:
 
 
 <img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/01 - Vettori/08.png?raw=true" alt="01" width="300" height="300"/><br>
+
+
+
+
+
+
+
+
+
+
+## Punti
+
+[Vai alla sezione Iniziale](#Struttura-dei-vettori)
+
+A differenza dei vettori classici che rappresentano magnitudine e direzione, 
+
+un **vettore di posizione** detto anche **punto** rappresenta una locazione nello spazio.
+
+Utili per dare coordinate inerenti ai vettori presenti nello spazio, punto di inizio, di fine ecc.
+
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/01 - Vettori/09.png?raw=true" alt="01" width="500" height="300"/><br>
+
+In figura **a** si mostra la distanza ricavata tra un punto **p** e **q**.
+
+In figura **b** si dimostra che **q** e dato dal punto **p** + il vettore sull'ipotenusa **v**.
+
 
