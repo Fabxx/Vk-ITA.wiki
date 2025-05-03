@@ -10,6 +10,7 @@
   <ul>
     <li><a href="https://www.khronos.org/vulkan/">Khronos Group</a></li>
     <li><a href="https://vkguide.dev/">VkGuide</a></li>
+    <li><a href="">Frank D. Luna</a></li>
   </ul>
 </div>
 
