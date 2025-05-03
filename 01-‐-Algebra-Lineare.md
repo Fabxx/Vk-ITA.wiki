@@ -386,4 +386,36 @@ In figura **b** si dimostra che **q** e dato dal punto **p** + il vettore sull'i
 
 ## Struttura matrici (TODO)
 
+**01.MATRICI**
+
+Una matrice $m \times n$ è un array rettangolare di numeri di 
+$m$ **righe** e $n$ **colonne.** Il prodotto tra il numero di righe e colonne ritorna la dimensione della matrice
+
+(una matrice 3x3 = 9 di dimensione).
+
+L'elemento della matrice è indicato con $M^{ij}$ dove **i** è la riga,
+**j** è la colonna.
+
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/02 - Matrici/01.png?raw=true" alt="01" width="700" height="200"/><br>
+
+La matrice **A** è una matrice 4x4, B è una matrice 3x2, u e v sono
+**vettori** rappresentati a matrice. E' possibile fare riferimento alla
+singola riga o colonna scrivendola a mo di vettore
+
+Vettori di riga:
+
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/02 - Matrici/02.png?raw=true" alt="02" width="500" height="200"/><br>
+
+
+Vettori di colonna:
+
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/02 - Matrici/03.png?raw=true" alt="03" width="500" height="200"/><br>
+
+
+Ogni colonna è un asse diverso, e il valore sulla riga appartiene ad un asse specifico.
+
+A11, A21 E A31 sono su x, gli altri sono su Y e Z
+
+
 ## Operazioni su matrici (TODO)
+
