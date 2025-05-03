@@ -113,10 +113,9 @@ vettore.
 
 Dato un vettore 
 
-**u** = ($u^{x},\ u^{y},\ u^{z}$) applichiamo il **Teorema di Pitagora**
+**u** = ($u^{x},\ u^{y},\ u^{z}$) applichiamo il **Teorema di Pitagora** sotto radice quadrata.
 
-**\|\|u\|\|** = ![](media/image1.png){width="0.9957622484689413in"
-height="0.39166666666666666in"}
+$||u|| = \sqrt{(u^x)^2 + (u^y)^2 + (u^z)^2}$
 
 Nota che qualsiasi risultato proveniente dal teorema è sempre sotto
 radice quadrata. Quindi il valore di \|\|u\|\| è **√x** dove x è il
@@ -126,8 +125,11 @@ risultato.
 
 un vettore **u** è normalizzato solo se la sua magnitudine è **1**
 
-dato un vettore **u** = {$u^{x},\ u^{y},\ u^{z}$} e averne ricavato la
-magnitudine, la normalizzazione di esso è:
+dato un vettore 
+
+**u** = ($u^{x},\ u^{y},\ u^{z}$) 
+
+e averne ricavato la magnitudine, la normalizzazione di esso è:
 
 **\|\|û\|\|** = $\frac{\left| |u| \right|}{\left| |u| \right|}$
 
@@ -136,21 +138,25 @@ normalizzato.
 
 - **PRODOTTO SCALARE (dot product)**
 
-Dati due vettori **u** = {$u^{x},\ u^{y},\ u^{z}$} e **v** =
-{$v^{x},\ v^{y},\ v^{z}$}
+Dati due vettori 
+
+**u** = ($u^{x},\ u^{y},\ u^{z}$) 
+
+**v** = ($v^{x},\ v^{y},\ v^{z}$)
 
 **u • v** = $(u^{x}\ v^{x})\  + \ (u^{y}\ v^{y})\  + \ (u^{z}\ v^{z})$
 
-E la **somma delle moltiplicazioni** tra i componenti. Genera un solo
-numero.
+E la **somma delle moltiplicazioni** tra i componenti. Genera un solo numero.
 
 - **PRODOTTO VETTORIALE (cross product)**
 
-Solo per vettori 3D, dati due vettori u = ($u^{x},\ u^{y},\ u^{z}$) e v
-= ($v^{x},\ v^{y},\ v^{z}$)
+Solo per vettori 3D, dati due vettori 
 
-**u x v** =
-(${(u}^{x}v^{y} - u^{y}v^{x}),\ \ {(u}^{y}v^{z} - u^{z}v^{y}),\ \ (u^{x}v^{z} - u^{z}v^{x}))$
+u = ($u^{x},\ u^{y},\ u^{z}$)
+
+v = ($v^{x},\ v^{y},\ v^{z}$)
+
+**u x v** = (${(u}^{x}v^{y} - u^{y}v^{x}),\ \ {(u}^{y}v^{z} - u^{z}v^{y}),\ \ (u^{x}v^{z} - u^{z}v^{x}))$
 
 Spiegazione:
 
@@ -160,10 +166,9 @@ assi.
 
 Questo genera un nuovo vettore 3D **w** ortogonale sia su V che su U.
 
-![](media/image2.png){width="1.8705971128608925in"
-height="2.1265452755905514in"}
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/01 - Vettori/05.png?raw=true" alt="01" width="300" height="300"/><br>
 
-Utile per avere un terzo asse con tre coordinate.
+Utile per avere un set di vettori 3D ortonormale (il capitolo "Angoli e Proiezioni Ortogonali" spiega questo termine)
 
 NOTA: L'operazione NON è **commutativa.**
 
@@ -176,3 +181,5 @@ allora è ortogonale.
 - **PSEUDO PRODOTTO VETTORIALE 2D (cross product)**
 
 Dato un vettore 2D u = ($u^{x},\ u^{y})$
+
+DA TERMINARE.
