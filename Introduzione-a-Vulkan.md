@@ -1,13 +1,14 @@
-# Introduzione a Vulkan
+<p align="center">
+  <img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/Vulkan_Logo.png?raw=true" alt="Vulkan Logo" width="600" height="300"/><br>
+  <em>
+    Documentazione italiana per algebra lineare e guida all'utilizzo dell'API Vulkan, basata su <code>VkGuide</code> e Vulkan 1.3
+  </em><br><br>
+  <em>Un ringraziamento speciale a:</em>
+</p>
 
-Benvenuti nella documentazione italiana su Vulkan!
-
-Questo tutorial coprirà gli argomenti in merito a Algebra Lineare e l'API vulkan per la programmazione su computer grafica.
-
-# Riferimenti
-
-Un ringraziamento speciale a:
-
-- Khronos Group
-
-- VkGuide
+<div align="center">
+  <ul>
+    <li><a href="https://www.khronos.org/vulkan/">Khronos Group</a></li>
+    <li><a href="https://vkguide.dev/">VkGuide</a></li>
+  </ul>
+</div>
