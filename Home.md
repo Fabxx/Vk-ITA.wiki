@@ -38,6 +38,10 @@ Se non avete esperienza potete approfondire il linguaggio nei seguenti link:
 
 in futuro gli esempi di codice C++ verranno forniti con documentazione in italiano.
 
+L'algebra discussa nella guida non è approfondita, ma si limita a spiegare le operazioni che ci sono dietro
+
+le librerie matematiche come glm o DirectX Math.
+
 # Riferimenti
 
 <div align="left">
