@@ -378,3 +378,12 @@ In figura **a** si mostra la distanza ricavata tra un punto **p** e **q**.
 In figura **b** si dimostra che **q** e dato dal punto **p** + il vettore sull'ipotenusa **v**.
 
 
+
+
+
+
+# Matrici
+
+## Struttura matrici (TODO)
+
+## Operazioni su matrici (TODO)
