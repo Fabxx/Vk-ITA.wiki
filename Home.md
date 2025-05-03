@@ -22,3 +22,17 @@ La guida sarà focalizzata su tre punti principali:
 - Introduzione all'API e alla logica di vulkan
 
 - Implementazione del codice e dei vari algoritmi
+
+# Target
+
+Questa guida è rivolta a chi abbia almeno un po' di esperienza in `C++`. 
+
+Se non avete esperienza potete approfondire il linguaggio nei seguenti link:
+
+<div align="left">
+  <ul>
+    <li><a href="https://www.learncpp.com/">Learncpp.com</a></li>
+  </ul>
+</div>
+
+in futuro gli esempi di codice C++ verranno forniti con documentazione in italiano.
