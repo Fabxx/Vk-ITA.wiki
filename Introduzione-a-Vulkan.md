@@ -12,3 +12,13 @@
     <li><a href="https://vkguide.dev/">VkGuide</a></li>
   </ul>
 </div>
+
+# Descrizione
+
+La guida sarà focalizzata su tre punti principali:
+
+- Algebra Lineare
+
+- Introduzione all'API e alla logica di vulkan
+
+- Implementazione del codice e dei vari algoritmi
