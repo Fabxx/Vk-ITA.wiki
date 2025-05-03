@@ -68,7 +68,9 @@ vengono scritte con il nome del vettore, e poi l'asse di riferimento.
 
 
 
-## Operazioni sui vettori [Vai alla sezione Iniziale](#Struttura-dei-vettori)
+## Operazioni sui vettori 
+
+[Vai alla sezione Iniziale](#Struttura-dei-vettori)
 
 - **ADDIZIONE:**
 
@@ -189,7 +191,9 @@ DA TERMINARE.
 
 
 
-## Angoli e Proiezioni Ortogonali [Vai alla sezione Iniziale](#Struttura-dei-vettori)
+## Angoli e Proiezioni Ortogonali 
+
+[Vai alla sezione Iniziale](#Struttura-dei-vettori)
 
 - **ANGOLO THETA**
 
@@ -243,7 +247,9 @@ NOTA: il vettore normalizzato nell'immagine è **w**, i vettori normalizzati cor
 
 
 
-## Ortogonalizzazione con prodotto scalare (Algoritmo di Gram-Schmidt) [Vai alla sezione Iniziale](#Struttura-dei-vettori)
+## Ortogonalizzazione con prodotto scalare (Algoritmo di Gram-Schmidt) 
+
+[Vai alla sezione Iniziale](#Struttura-dei-vettori)
 
 Dato un set di vettori 
 
