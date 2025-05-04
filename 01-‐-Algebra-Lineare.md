@@ -510,7 +510,14 @@ B = \begin{bmatrix}
 \end{bmatrix}
 $$
 
-TODO: Aggiungi grafica del prodotto matriciale.
+
+$$
+AB = \begin{bmatrix}
+1 • 6 + 5 • 5 & 1 • 2 + 5 • (-8)  \\
+2 • 6 + 3 • 5 & 2 • 2 + 3 • (-8) 
+\end{bmatrix}
+$$
+
 
 NOTA: Non confonderlo con il prodotto scalare tra matrici!
 
