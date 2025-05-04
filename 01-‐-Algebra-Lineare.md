@@ -524,7 +524,9 @@ NOTA: Non confonderlo con il prodotto scalare tra matrici!
 
 - **PRODOTTO Vettore x Matrice**
 
-E' la somma delle moltiplicazione vettore x colonna, ogni elemento del vettore viene moltiplicato per l'elemento in colonna.
+E' la somma delle moltiplicazioni vettore x colonna, ogni elemento del vettore viene moltiplicato per l'elemento in colonna corrispondente.
+
+(il primo elemento nel vettore con il primo elemento della colonna, il secondo elemento del vettore con il secondo elemento della colonna e cosi via.)
 
 $$u = (x,\ y,\ z)$$
 
