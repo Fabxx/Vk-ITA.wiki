@@ -419,7 +419,7 @@ A11, A21 E A31 sono su x, gli altri sono su Y e Z
 
 ## Operazioni su matrici
 
-**02.OPERAZIONI SU MATRICI**
+[Vai alla sezione Iniziale](#Struttura-dei-vettori)
 
 - **SOMMA**
 
@@ -485,36 +485,50 @@ Ak = \begin{bmatrix}
 \end{bmatrix} \quad
 $$
 
-- **PRODOTTO SCALARE (Matrice x Matrice)**
+- **PRODOTTO MATRICIALE (Matrice x Matrice)**
 
-Date due matrici A e B, per poter effettuare il prodotto scalare tra le
-due:
+Date due matrici A e B, per poter effettuare il prodotto matriciale tra le due:
 
-- Il numero delle colonne di A deve essere uguale al numero di righe di
-  B.
+- Il numero delle colonne di A deve essere uguale al numero di righe di B.
 
-- Le dimensioni delle righe e delle colonne devono combaciare (stesso
-  numero di elementi)
+- Le dimensioni delle righe e delle colonne devono combaciare (stesso numero di elementi)
 
-- La moltiplicazione è **riga x colonna**. $A^{i}$ viene moltiplicato
-  per $B^{j}$. Il prodotto scalare viene sommato.
+- La moltiplicazione è **riga x colonna**. $A^{i}$ viene moltiplicato per $B^{j}$. Il prodotto scalare viene sommato.
+  
+  la riga i-esima viene moltiplicata per tutte le colonne j-esime.
 
-$A = \ \begin{bmatrix}
+$$
+A = \begin{bmatrix}
 1 & 5 \\
- - 2 & 3
-\end{bmatrix}\ B = \ \begin{bmatrix}
-3 & 15 \\
- - 6 & 9
-\end{bmatrix}\ \ $ // 2 colonne A, 2 righe B, entrambe 2D
+2 & 3
+\end{bmatrix} \quad
+B = \begin{bmatrix}
+6 & 2 \\
+5 & -8
+\end{bmatrix}
+$$
 
-$$A \cdot B = (1 \times 3) + \ (5 \times - 6) + \ (1 \times 15) + \ (5 \times 9)$$
 
-Si ripete per tutto il resto.
+$$
+A \cdot B =
+\begin{bmatrix}
+1 \cdot 6 + 5 \cdot 5 & 1 \cdot 2 + 5 \cdot (-8) \\
+2 \cdot 6 + 3 \cdot 5 & 2 \cdot 2 + 3 \cdot (-8)
+\end{bmatrix}
+=
+\begin{bmatrix}
+31 & -38 \\
+27 & -20
+\end{bmatrix}
+$$
 
-- **PRODOTTO SCALARE (Vettore x Matrice)**
 
-E' la somma delle moltiplicazioni riga x colonna, per ogni elemento in
-riga si scorre nella colonna:
+NOTA: Non confonderlo con il prodotto scalare tra matrici!
+
+
+- **PRODOTTO Vettore x Matrice**
+
+E' la somma delle moltiplicazioni riga x colonna, per ogni elemento in riga si scorre nella colonna:
 
 $$u = (x,\ y,\ z)$$
 
