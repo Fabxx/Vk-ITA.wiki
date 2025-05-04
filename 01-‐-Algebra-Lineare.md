@@ -495,7 +495,9 @@ Date due matrici A e B, per poter effettuare il prodotto matriciale tra le due:
 
 - La moltiplicazione è **riga x colonna**. $A^{i}$ viene moltiplicato per $B^{j}$. Il prodotto scalare viene sommato.
   
-  la riga i-esima viene moltiplicata per tutte le colonne j-esime.
+  Ciascuna riga di **A** viene moltiplicata per tutte le colonne di **B**.
+
+  Solo dopo aver terminato le colonne di **B** si passa alla riga successiva di **A**
 
 $$
 A = \begin{bmatrix}
