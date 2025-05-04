@@ -48,5 +48,6 @@ le librerie matematiche come glm o DirectX Math.
 <div align="left">
   <ul>
     <li><a href="https://github.com/KhronosGroup/Vulkan-Samples">Vulkan Samples</a></li>
+    <li><a href="https://saxarona.github.io/mathjax-viewer/?input=">MathJax</a></li>
   </ul>
 </div>
