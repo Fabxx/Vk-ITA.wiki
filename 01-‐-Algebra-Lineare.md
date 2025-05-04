@@ -510,20 +510,7 @@ B = \begin{bmatrix}
 \end{bmatrix}
 $$
 
-
-$$
-A \cdot B =
-\begin{bmatrix}
-1 \cdot 6 + 5 \cdot 5 & 1 \cdot 2 + 5 \cdot (-8) \\
-2 \cdot 6 + 3 \cdot 5 & 2 \cdot 2 + 3 \cdot (-8)
-\end{bmatrix}
-=
-\begin{bmatrix}
-31 & -38 \\
-27 & -20
-\end{bmatrix}
-$$
-
+TODO: Aggiungi grafica del prodotto matriciale.
 
 NOTA: Non confonderlo con il prodotto scalare tra matrici!
 
