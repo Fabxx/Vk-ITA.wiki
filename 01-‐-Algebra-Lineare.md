@@ -382,7 +382,7 @@ In figura **b** si dimostra che **q** e dato dal punto **p** + il vettore sull'i
 
 
 
-# Matrici
+# Matrici (Da Terminare)
 
 [Vai alla sezione Iniziale](#Struttura-dei-vettori)
 
@@ -558,3 +558,8 @@ $$A^{T} = \begin{bmatrix}
 Le righe diventano colonne
 
 
+
+
+
+
+## Trasformazioni (TODO)
