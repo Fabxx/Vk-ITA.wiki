@@ -9,7 +9,7 @@ per compilare il progetto.
 
 ## Struttura dei file
 
-- `vk_engine.hpp/cpp` :    Classe principale dell'engine.
+- `vk_engine.hpp/cpp` :    Classe principale dell'engine. Conterrà le funzioni di rendering.
 
 - `main.cpp` :             Chiama le funzioni vk_engine per iniziare a renderizzare.
 
