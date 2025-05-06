@@ -6,6 +6,8 @@ E’ un API cross-platform sviluppata dal Khronos Group progettata per essere us
 
 ## Quando usare Vulkan?
 
+[Vai alla sezione Iniziale](#Struttura-dei-vettori)
+
 Se il tuo collo di bottiglia è la GPU, Vulkan non farà miracoli nel migliorare le prestazioni. Tuttavia, se bisogna renderizzare scene CAD, grandi 
 mappe o mondi dinamici allora le capacità di parallelismo dell’API porteranno benefici.
 
@@ -13,6 +15,8 @@ I driver mobile per telefoni sono frammentati, solo i dispositivi più recenti i
 
 
 ## Validation Layers
+
+[Vai alla sezione Iniziale](#Struttura-dei-vettori)
 
 Sono una funzionalità opzionale di Vulkan, permettono di verificare se si sta usando correttamente l’API e aiutano ad individuare errori, 
 ad esempio uso di enumerativi errati, problemi di sincronizzazioni, controllo dell’emivita degli oggetti, configurazioni incorrette e cosi via.
@@ -24,6 +28,8 @@ In questo tutorial verranno usate librerie di supporto per facilitare lo svilupp
 
 
 ## Utilizzo e mentalità
+
+[Vai alla sezione Iniziale](#Cosa-è-Vulkan)
 
 L’API ha un design a oggetti che puoi creare e utilizzare manualmente, non solo per le risorse della GPU come Immagini/Textures e Buffer (spazi di memoria) ma anche molte configurazioni interne.
 
