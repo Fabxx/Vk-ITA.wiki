@@ -4,6 +4,9 @@ Il codice è disponibile [qui](https://github.com/Fabxx/Vk-ITA/tree/main/Vulkan/
 
 Puoi clonare la repository con `git clone https://github.com/Fabxx/Vk-ITA` sul tuo desktop per poi importare il progetto in visual studio.
 
+Una volta aperto in visual studio, fare tasto destro su `CMakeLists.txt` e cliccare su `Configura App`. Questo scaricherà le dipendenze necessarie
+per compilare il progetto.
+
 
 NOTA: 
 
