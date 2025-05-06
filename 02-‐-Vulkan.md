@@ -1,8 +1,10 @@
-# Cosa è Vulkan?
+# Introduzione a Vulkan
+
+## Cosa è Vulkan?
 
 E’ un API cross-platform sviluppata dal Khronos Group progettata per essere usata in contesti ad alte prestazioni sfruttando il multi-threading. 
 
-# Quando usare Vulkan?
+## Quando usare Vulkan?
 
 Se il tuo collo di bottiglia è la GPU, Vulkan non farà miracoli nel migliorare le prestazioni. Tuttavia, se bisogna renderizzare scene CAD, grandi 
 mappe o mondi dinamici allora le capacità di parallelismo dell’API porteranno benefici.
@@ -10,7 +12,7 @@ mappe o mondi dinamici allora le capacità di parallelismo dell’API porteranno
 I driver mobile per telefoni sono frammentati, solo i dispositivi più recenti implementano Vulkan e potrebbero non fornire la miglior implementazione dell’API a disposizione confrontata con il mondo Desktop. I telefoni con driver decenti beneficiano delle prestazioni di Vulkan, risparmiando anche il consumo di batteria.
 
 
-# Validation Layers
+## Validation Layers
 
 Sono una funzionalità opzionale di Vulkan, permettono di verificare se si sta usando correttamente l’API e aiutano ad individuare errori, 
 ad esempio uso di enumerativi errati, problemi di sincronizzazioni, controllo dell’emivita degli oggetti, configurazioni incorrette e cosi via.
@@ -21,7 +23,7 @@ Address Sanitizer (incluso in LLVM) e Valgrind (Linux). Tuttavia questi strument
 In questo tutorial verranno usate librerie di supporto per facilitare lo sviluppo del setup iniziale e dell'allocazione di memoria degli oggetti.
 
 
-# Utilizzo e mentalità
+## Utilizzo e mentalità
 
 L’API ha un design a oggetti che puoi creare e utilizzare manualmente, non solo per le risorse della GPU come Immagini/Textures e Buffer (spazi di memoria) ma anche molte configurazioni interne.
 
