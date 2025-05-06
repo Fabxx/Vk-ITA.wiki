@@ -35,6 +35,8 @@ comportamento dell'API.
 
 # Oggetti API
 
+[Vai alla sezione Iniziale](#Codice-setup)
+
 Vulkan a differenza di OpenGL non ha uno stato globale, ciò significa che il dispositivo e l'istanza della GPU devono essere inoltrate ad ogni chiamata
 dell'API.
 
