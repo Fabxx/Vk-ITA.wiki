@@ -103,6 +103,8 @@ limite genererebbero troppi FPS, causando un surriscaldamento dei componenti.
 
 # Esecuzione dei Comandi in Vulkan
 
+[Vai alla sezione Iniziale](#Codice-setup)
+
 <img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/vk Cmds.png?raw=true" alt="Vk CMDs" width="600" height="500"/>
 
 
