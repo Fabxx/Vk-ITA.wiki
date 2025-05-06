@@ -101,6 +101,9 @@ Tuttavia, per applicazioni meno intensive è consigliato usare una delle due mod
 limite genererebbero troppi FPS, causando un surriscaldamento dei componenti.
 
 
+
+
+
 # Esecuzione dei Comandi in Vulkan
 
 [Vai alla sezione Iniziale](#Codice-setup)
@@ -135,3 +138,20 @@ Supporta 2 famiglie di code di cui:
 - la prima supporta 16 code in totale, e tutte le operazioni generiche.
 
 - la seconda supporta solo 1 coda e solo per operazioni di trasferimento
+
+
+Una volta preparato il buffer questo può essere inoltrato alla GPU, questo NON DEVE essere distrutto durante l'esecuzione, `VkFence` ci aiuta in questo
+sincronizzando lo stato dei buffer nella GPU con la CPU.
+
+
+
+
+
+
+# Sincronizzazione
+
+[Vai alla sezione Iniziale](#Codice-setup)
+
+## VkFence
+
+Usata per la comunicazione tra CPU -> GPU, la funzione `VkQueueSubmit()` accetta un parametro di tipo `VkFence`, se usato possiamo sapere dalla CPU se l'esecuzione dei buffer è in corso o terminata. Nel codice la fence è impostata per ogni struttura che contiene i command buffer.
