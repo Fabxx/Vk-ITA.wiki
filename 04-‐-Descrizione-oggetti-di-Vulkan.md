@@ -101,6 +101,11 @@ Tuttavia, per applicazioni meno intensive è consigliato usare una delle due mod
 limite genererebbero troppi FPS, causando un surriscaldamento dei componenti.
 
 
+Un esempio visivo di come viene costruita e presentata la Swapchain, gentilmente offerta da Élie Michel, il manutentore di WebGPU C++
+
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/swapchain.gif?raw=true" alt="Swapchain" width="800" height="500"/>
+
+
 
 
 
