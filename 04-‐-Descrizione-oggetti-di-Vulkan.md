@@ -155,3 +155,11 @@ sincronizzando lo stato dei buffer nella GPU con la CPU.
 ## VkFence
 
 Usata per la comunicazione tra CPU -> GPU, la funzione `VkQueueSubmit()` accetta un parametro di tipo `VkFence`, se usato possiamo sapere dalla CPU se l'esecuzione dei buffer è in corso o terminata. Nel codice la fence è impostata per ogni struttura che contiene i command buffer.
+
+## VkSemaphore
+
+Usato per sincronizzazioni GPU -> GPU, nello specifico per definire l'ordine di esecuzione delle operazioni sulla GPU. 
+
+Un semaforo si comporta come un collegamento tra le operazioni nelle code. Una operazione deve inviare un segnale al semaforo, l'altra operazione deve attendere su di esso. E' possibile avere più operazioni che attendono sullo stesso semaforo, ma puoi inviare solo un segnale su una operazione.
+
+Se un operazione è in attesa di un semaforo, significa che questa non verrà eseguita fin quando il segnale non cambia.
