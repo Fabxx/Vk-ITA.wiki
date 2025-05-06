@@ -1,4 +1,4 @@
-## Codice setup
+# Codice setup
 
 Il codice è disponibile [qui](https://github.com/Fabxx/Vk-ITA/tree/main/Vulkan/01%20-%20Setup%20iniziale)
 
@@ -15,7 +15,7 @@ in altri progetti futuri. Tuttavia, questo capitolo spiegherà come funziona il 
 comportamento dell'API.
 
 
-# Inizializzazione API
+# Oggetti API
 
 Vulkan a differenza di OpenGL non ha uno stato globale, ciò significa che il dispositivo e l'istanza della GPU devono essere inoltrate ad ogni chiamata
 dell'API.
