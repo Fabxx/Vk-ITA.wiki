@@ -55,8 +55,19 @@ Per passare i dati ad una shader, dobbiamo creare degli agganci (bindings). In v
 Un `VkDescriptorSets` è una collezione di questi puntatori che sono legati fra loro. Vulkan NON PERMETTE l'aggancio di singole risorse verso le shader.
 
 
-Un set è allocato tramite una `VkDescriptorPool`, usando un `VkDescriptorLayout` che descrive cosa contiene il set di puntatori (ad esempio 2 immagini)
+Un set è allocato tramite una `VkDescriptorPool`, usando un `VkDescriptorLayout` che descrive la disposizione e il contenuto del set di puntatori (ad esempio 2 immagini)
 Una volta creato il set questo può essere aggiornato con `VkUpdateDescriptorSets`, che prende un array di `VkWriteDescriptorSet`. Dopo aver configurato il set, puoi agganciarlo alla pipeline usando `VkBindDescriptorSets` e i suoi dati saranno disponibili nella shader.
 
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/descriptorSets.png?raw=true" alt="shaders" width="1000" height="500"/>
+
+
+
+
+## Push Constants
+[Vai alla sezione Iniziale](#Codice-setup)
+
+Tecnia usata solo in Vulkan, riserva una piccola porzione di memoria che permette l'invio diretto di dati alle shaders. E' veloce ma molto limitato, i vendor delle GPU consigliano di usare questa tecnica per inviare indici di locazioni di memoria alle shader, per permettere ad esse di accedere più in fretta a buffer più grandi.
+
+Le push constants vanno create nel momento in cui si sta registrando il command buffer.
 
 
