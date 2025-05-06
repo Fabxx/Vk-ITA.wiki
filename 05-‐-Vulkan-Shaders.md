@@ -77,5 +77,13 @@ Per costruire una compute pipeline, dobbiamo prima definirne la disposizione per
 possiamo eseguirla chiamando `VkCmdBindPipeline` e poi `VkCmdDispatch`. Quando chiamiamo questa funzione, diamo a Vulkan un numero di gruppi di lavoro per lanciare 3 dimensioni X Y e Z. Nel nostro caso disegneremo un'immagine quindi sfrutteremo 2 dimensioni, eseguendo un solo gruppo di lavoro per pixel nell'immagine.
 
 
-Nella shader stessa abbiamo `layout (local_size_x = 16, local_size_y = 16) in;`, stiamo impostando la dimensione del gruppo di lavoro,
+In questo caso, nella shader abbiamo `layout (local_size_x = 16, local_size_y = 16) in;`, stiamo impostando la dimensione di un gruppo di lavoro.
+Per ogni unità di lavoro proveniente dal `VkCmdDispatch` abbiamo 16x16 corsie di esecuzione che scrivono in un pixel di 16x16. Nel codice della shader
+possiamo accedere all'indice della corsia attuale con una variaible di tipo:
+
+- `gl_LocalInvocationID`
+
+- `gl_GlobalInvocationID`
+
+- `gl_WorkGroupID`
 
