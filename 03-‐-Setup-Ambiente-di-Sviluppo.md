@@ -11,3 +11,7 @@
 - Scarica [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#windows)
 
   - Nell'installer installa anche le librerie di sviluppo se non sono già impostate di default.
+
+- Scarica [Git](https://git-scm.com/downloads)
+
+  - Nell'installer si possono lasciare anche le impostazioni di default, ma potete configurarlo a vostro piacimento.
