@@ -7,6 +7,24 @@ Puoi clonare la repository con `git clone https://github.com/Fabxx/Vk-ITA` sul t
 Una volta aperto in visual studio, fare tasto destro su `CMakeLists.txt` e cliccare su `Configura App`. Questo scaricherà le dipendenze necessarie
 per compilare il progetto.
 
+## Struttura dei file
+
+- `vk_engine.hpp/cpp` :    Classe principale dell'engine.
+
+- `main.cpp` :             Chiama le funzioni vk_engine per iniziare a renderizzare.
+
+- `vk_init.hpp/cpp` :      Funzioni di aiuto per creare le strutture vulkan.
+
+- `vk_images.h/cpp` :      Funzioni di aiuto per le immagini Vulkan.
+
+- `vk_pipelines.h/cpp` :   Contiene astrazioni per le pipeline
+
+- `vk_descriptors.h/cpp` : Contiene astrazioni per i descrittori.
+
+- `vk_loader.h/cpp` :      Contiene la logica per caricare modelli 3D con GLTF.
+
+- `vk_types.h` :           L'intera codebase include questo file, distribuendo tipi usati molto frequentemente come strutture e inclusioni.
+
 
 NOTA: 
 
