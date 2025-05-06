@@ -65,3 +65,17 @@ su una risoluzione differente. Ci sono diverse modalità di swapchain tra cui:
     che essa si svuoti man mano che presenta altre immagini. Questo porta a un `Vsync Forzato`, bloccando gli FPS al refresh rate del monitor.
 
     Esempio, se hai un monitor a 144Hz, il Vsync genera 144FPS.
+
+- `VK_PRESENT_MODE_FIFO_RELAXED_KHR`:
+
+  - VSync adattivo, se gli FPS dell'app sono più bassi del refresh rate, la chain spinge direttamente le immagini sulla finestra, causando tearing.
+
+- `VK_PRESENT_MODE_MAILBOX_KHR`
+
+  - E' una lista di immagini, mentre un'immagine viene mostrata sullo schermo renderizzi costantemente le altre in lista. 
+    Quando è il momento di mostrare l'immagine selezionerà la più recente. E' una tecnica da usare se si vuole applicare il 
+    triple-buffering senza VSync forzato.
+
+In applicazioni di rendering intensivo la configurazione MAILBOX è la più efficiente poiché non impone un limite sul frame rate. 
+Tuttavia, per applicazioni meno intensive è consigliato usare una delle due modalità FIFO per impostare un limite. Poiché senza 
+limite genererebbero troppi FPS, causando un surriscaldamento dei componenti.
