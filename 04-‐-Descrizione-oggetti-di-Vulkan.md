@@ -168,3 +168,33 @@ Usato per sincronizzazioni GPU -> GPU, nello specifico per definire l'ordine di 
 Un semaforo si comporta come un collegamento tra le operazioni nelle code. Una operazione deve inviare un segnale al semaforo, l'altra operazione deve attendere su di esso. E' possibile avere più operazioni che attendono sullo stesso semaforo, ma puoi inviare solo un segnale su una operazione.
 
 Se un operazione è in attesa di un semaforo, significa che questa non verrà eseguita fin quando il segnale non cambia.
+
+
+
+# Render Loop
+
+[Vai alla sezione Iniziale](#Codice-setup)
+
+Le nostre strutture per il rendering saranno di tipo `double-buffered`, cosi mentre la GPU renderizza il primo frame con i comandi, la CPU può lavorare sul frame successivo. Tuttavia, se la CPU ha terminato l'elaborazione dell'ultimo frame dobbiamo metterla in pausa, fin quando il primo frame non viene eseguito.
+
+Il nostro rendering è sincronizzato con la swapchain e con la richiesta da parte del sistema operativo di disegnare un frame, perché vogliamo disegnare e mostrare su una finestra. Tuttavia, se vogliamo fare rendering per salvarlo in un file per testing o debug senza mostrare nulla, in quel caso potremmo
+anche rimuovere o disattivare la swapchain.
+
+
+## Layout delle Immagini
+
+Le GPU immagazzinano le immagini in diversi formati, a seconda delle necessità all'interno della loro memoria.
+Una `Disposizione dell'immagine` è un'astrazione di Vulkan su questi formati. 
+
+Un'immagine che è in sola lettura avrà una disposizione diversa rispetto ad una in scrittura.
+Per cambiare la disposizione, vulkan applica delle `barriere di pipeline`, che è sia un modo per sincronizzare i command buffer, 
+ma anche effettuare delle `transizioni` sulle disposizioni delle immagini. 
+
+I tipi di transizioni posso cambiare in base all'hardware, ed è necessario usare i validation layers per verificare che le transizioni siano corrette, altrimenti ci ritroveremo con codice che ad esempio funziona su GPU NVIDIA, ma non su AMD, o viceversa.
+
+L'immagine che otteniamo dalla swapchain è in uno `stato invalido`, e per poter effettuare operazioni di scrittura su di essa dobbiamo
+modificarne il layout in scrittura, per poi rimetterla in lettura e passarla alla swapchain.
+
+In Vulkan 1.3 utilizziamo il `rendering dinamico`, dove effettuiamo le transizioni manualmente, ma ci risparmia molto lavoro lato pipeline.
+
+Nella versione legacy, dovremmo gestire manualmente il `FrameBuffer` e i `RenderPass`, ma non è questo il caso
