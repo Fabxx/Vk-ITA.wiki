@@ -99,3 +99,37 @@ su una risoluzione differente. Ci sono diverse modalità di swapchain tra cui:
 In applicazioni di rendering intensivo la configurazione MAILBOX è la più efficiente poiché non impone un limite sul frame rate. 
 Tuttavia, per applicazioni meno intensive è consigliato usare una delle due modalità FIFO per impostare un limite. Poiché senza 
 limite genererebbero troppi FPS, causando un surriscaldamento dei componenti.
+
+
+# Esecuzione dei Comandi in Vulkan
+
+<img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/assets/vk Cmds.png?raw=true" alt="Vk CMDs" width="600" height="500"/>
+
+
+Spiegazione:
+
+- `VkCommandPool` crea uno spazio di memoria vuoto da associare ad un `VkCommandBuffer`
+
+- I comandi Vulkan da eseguire sulla GPU vengono codificati e inseriti nel `VkCommandBuffer`
+
+- Infine, i comandi vengono inoltrati in una coda per poter eseguire i comandi sulla GPU
+
+
+E' possibile inoltrare lo stesso command buffer più volte, ma solo una volta per thread. Quindi per sfruttare il multithreading, ogni thread
+dovrebbe avere almeno un command pool e un command buffer associato.
+
+
+## VkQueue
+
+Una Queue è una coda d'esecuzione per i comandi sulla GPU. Ogni GPU supporta molteplici Queue che possono essere usate in parallelo per effettuare
+comandi in background che non riguardano il rendering principale.
+
+Ci sono diverse `Famiglie` di Queue che indica il tipo di coda e quali comandi supporta.
+
+Esempio con una [GTX 750 Ti](https://vulkan.gpuinfo.org/displayreport.php?id=8859#queuefamilies)
+
+Supporta 2 famiglie di code di cui:
+
+- la prima supporta 16 code in totale, e tutte le operazioni generiche.
+
+- la seconda supporta solo 1 coda e solo per operazioni di trasferimento
