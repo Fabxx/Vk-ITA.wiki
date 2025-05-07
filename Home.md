@@ -14,6 +14,7 @@
     <li><a href="https://eliemichel.github.io/LearnWebGPU/index.html">WebGPU</a></li> 
     <li><a href="">Frank D. Luna</a></li>
     <li><a href="https://github.com/eliemichel">Élie Michel</a></li>
+    <li><a href="https://github.com/Carcodee">Carlos Matecki</a></li>
   </ul>
 </div>
 
