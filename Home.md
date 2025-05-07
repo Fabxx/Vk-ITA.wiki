@@ -17,6 +17,10 @@
   </ul>
 </div>
 
+# Avvertenza
+
+La guida è in fase alpha e sarà soggetta a cambiamenti.
+
 # Descrizione
 
 La guida sarà focalizzata su tre punti principali:
