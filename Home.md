@@ -10,7 +10,7 @@
 <div align="center">
   <ul>
     <li><a href="https://www.khronos.org/">Khronos Group</a></li>
-    <li><a href="https://vkguide.dev/">VkGuide</a></li>
+    <li><a href="https://docs.vulkan.org/tutorial/latest/00_Introduction.html">Khronos Vulkan Tutorial</a></li>
     <li><a href="https://eliemichel.github.io/LearnWebGPU/index.html">WebGPU</a></li> 
     <li><a href="">Frank D. Luna</a></li>
     <li><a href="https://github.com/eliemichel">Élie Michel</a></li>
