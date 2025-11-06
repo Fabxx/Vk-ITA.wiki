@@ -2,7 +2,7 @@
   <img src="https://github.com/Fabxx/Vulkan-ITA/blob/main/Vulkan.png?raw=true" alt="Vulkan Logo" width="600" height="300"/><br>
   <em>Copyright Fabxx 2025</em><br><br>
   <em>
-    Documentazione italiana per algebra lineare e guida all'utilizzo dell'API Vulkan, basata su <code>VkGuide</code> e Vulkan 1.3
+    Documentazione italiana per algebra lineare e guida all'utilizzo dell'API Vulkan 1.4
   </em><br><br>
   <em>Un ringraziamento speciale a:</em>
 </p>
